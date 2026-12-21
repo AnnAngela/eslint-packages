@@ -192,7 +192,7 @@ jobs:
           cache: pnpm
 
       - name: Create release PR or publish packages
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           # v2 起 token 仅从 github-token 输入读取；显式传入与顶层 env.GITHUB_TOKEN
           # 同值的 token（两者不一致时 action 会直接报错）
